@@ -128,7 +128,6 @@ svg.fill { fill: currentColor; stroke: none; }
 .float img { width: 22px; height: 22px; }
 .f1 { top: 8%; left: 2%; }
 .f2 { top: 46%; right: -2%; animation-delay: 1.3s; }
-.f3 { bottom: 4%; left: 10%; animation-delay: 2.6s; }
 @keyframes bob { 50% { transform: translateY(-10px); } }
 
 @media (max-width: 820px) {

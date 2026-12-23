@@ -8,11 +8,11 @@ const habilidades = [
   { titulo: "Linguagens", icone: '<path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>',
     itens: [["Java", "java"], ["JavaScript", "javascript"], ["TypeScript", "typescript"], ["Python", "python"], ["C++", "cplusplus"], ["HTML", "html5"], ["CSS", "css3"]] },
   { titulo: "Frameworks e plataformas", icone: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
-    itens: [["Spring Boot", "spring"], ["Angular", "angular"], ["React", "react"], ["Node.js", "nodejs"], ["Android", "android"], ["Vite", "vitejs"]] },
+    itens: [["Spring Boot", "spring"], ["Angular", "angular"], ["React", "react"], ["Node.js", "nodejs"], ["Vite", "vitejs"]] },
   { titulo: "Banco de dados", icone: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
     itens: [["PostgreSQL", "postgresql"], ["MySQL", "mysql"], ["SQLite", "sqlite"]] },
   { titulo: "Ferramentas", icone: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
-    itens: [["Git", "git"], ["GitHub", "github", true], ["Docker", "docker"], ["Vercel", "vercel", true], ["VS Code", "vscode"], ["Android Studio", "androidstudio"], ["IntelliJ", "intellij"]] },
+    itens: [["Git", "git"], ["GitHub", "github", true], ["Docker", "docker"], ["Vercel", "vercel", true], ["VS Code", "vscode"], ["IntelliJ", "intellij"]] },
 ];
 
 const projetos = [
@@ -138,7 +138,7 @@ addEventListener("resize", buildDots);
 buildDots();
 
 /* Efeito de digitação */
-const frases = ["Desenvolvedor Full Stack", "Desenvolvedor Android", "Graduando em Sistemas para Internet"];
+const frases = ["Desenvolvedor Full Stack", "Graduando em Sistemas para Internet"];
 const alvo = $("#digitando");
 if (matchMedia("(prefers-reduced-motion: reduce)").matches) alvo.textContent = frases[0];
 else (function loop(f = 0, c = 0, apagando = false) {
