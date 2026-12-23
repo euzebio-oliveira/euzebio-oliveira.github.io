@@ -1,6 +1,6 @@
 # Portfólio — Euzébio Oliveira
 
-Site pessoal publicado em https://euzebio-chokolate.github.io
+Site pessoal publicado em https://euzebio-oliveira.github.io
 
 HTML, CSS e JavaScript puros, sem build.
 

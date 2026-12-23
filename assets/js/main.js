@@ -1,7 +1,7 @@
 /* =========================================================
    DADOS — edite aqui para mudar habilidades e projetos
    ========================================================= */
-const GH = "https://github.com/euzebio-chokolate/";
+const GH = "https://github.com/euzebio-oliveira/";
 const ICON = (n) => `./assets/img/skills/${n}.svg`;
 
 const habilidades = [
@@ -45,12 +45,12 @@ const projetos = [
     resumo: "Jogo de adivinhar a palavra do dia em seis tentativas, direto no navegador.",
     texto: "Jogo de palavras feito com JavaScript puro: o jogador tem seis tentativas para descobrir uma palavra de cinco letras.",
     pontos: ["Teclado virtual e físico", "Estatísticas e configurações", "Publicado no GitHub Pages"],
-    tech: ["HTML", "CSS", "JavaScript"], repo: "Jogo-palavra-JS", live: "https://euzebio-chokolate.github.io/Jogo-palavra-JS/" },
+    tech: ["HTML", "CSS", "JavaScript"], repo: "Jogo-palavra-JS", live: "https://euzebio-oliveira.github.io/Jogo-palavra-JS/" },
   { nome: "Sett the Boss", tipo: "Site temático", badge: "Online", img: "sett.webp",
     resumo: "Site sobre o campeão Sett, com história, habilidades, builds e skins.",
     texto: "Site de várias páginas sobre o campeão Sett, de League of Legends.",
     pontos: ["Páginas de história, habilidades, builds e galeria de skins", "Menu responsivo", "Publicado no GitHub Pages"],
-    tech: ["HTML", "CSS", "JavaScript"], repo: "Sett-the-Boss-", live: "https://euzebio-chokolate.github.io/Sett-the-Boss-/" },
+    tech: ["HTML", "CSS", "JavaScript"], repo: "Sett-the-Boss-", live: "https://euzebio-oliveira.github.io/Sett-the-Boss-/" },
   { nome: "Sistema de Biblioteca", tipo: "Java · POO", icon: "java", cor: ["#8b5a3c", "#e6c8a0"],
     resumo: "Cadastro de livros e leitores e controle de empréstimos e devoluções, em Java.",
     texto: "Aplicação de console para gerenciar uma biblioteca, construída com os conceitos de Programação Orientada a Objetos e um banco de dados em memória.",
